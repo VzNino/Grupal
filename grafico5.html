@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gráfico 5</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        nav {
+            background-color: #b449b1;
+            padding: 15px 0;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        nav ul li a:hover, nav ul li a.activo {
+            background-color: rgb(233, 109, 233);
+        }
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        p {
+            text-align: center; /* Centramos la descripción */
+        }
+        .svg-box {
+            display: flex;
+            flex-direction: row; /* Cambio principal para alineación horizontal */
+            justify-content: center; /* Centramos las figuras */
+            flex-wrap: wrap; /* Permitimos que se acomoden en pantallas pequeñas */
+            gap: 20px;
+            align-items: center;
+        }
+        .svg-box svg {
+            background-color: #ecf0f1;
+            border: 1px dashed #7f8c8d;
+            max-width: 100%;
+        }
+        .back-link {
+            display: block; /* Cambiamos a bloque para poder centrar el botón */
+            text-align: center;
+            margin-top: 30px;
+            color: #b449b1;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="grafico1.html">GRÁFICO 1</a></li>
+            <li><a href="grafico2.html">GRÁFICO 2</a></li>
+            <li><a href="grafico3.html">GRÁFICO 3</a></li>
+            <li><a href="grafico4.html">GRÁFICO 4</a></li>
+            <li><a href="grafico5.html" class="activo">GRÁFICO 5</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Gráfico 5</h1>
+        <p>Este gráfico muestra un robot y un cohete en dos composiciones distintas.</p>
+        <div class="svg-box">
+            <svg width="250" height="350">
+              <rect x="90" y="10" width="10" height="30" fill="#00B050" stroke="black"/>
+              <rect x="150" y="10" width="10" height="30" fill="#00B050" stroke="black"/>
+              <rect x="75" y="40" width="100" height="80" fill="red" stroke="black"/>
+              <circle cx="100" cy="70" r="12" fill="yellow" stroke="black"/>
+              <circle cx="150" cy="70" r="12" fill="yellow" stroke="black"/>
+              <rect x="100" y="95" width="50" height="15" fill="#9BC2E6" stroke="black"/>
+              <rect x="115" y="120" width="20" height="30" fill="#2E528E" stroke="black"/>
+              <rect x="65" y="150" width="120" height="140" fill="#4472C4" stroke="black"/>
+              <rect x="110" y="165" width="30" height="30" fill="#00B050" stroke="black"/>
+              <rect x="110" y="205" width="30" height="30" fill="red" stroke="black"/>
+              <rect x="110" y="245" width="30" height="30" fill="yellow" stroke="black"/>
+              <polygon points="65,150 15,190 65,210" fill="#00B050" stroke="black"/>
+              <polygon points="185,150 235,190 185,210" fill="#00B050" stroke="black"/>
+              <circle cx="95" cy="310" r="20" fill="red" stroke="black"/>
+              <circle cx="155" cy="310" r="20" fill="red" stroke="black"/>
+            </svg>
+            <svg width="200" height="350">
+              <rect x="60" y="250" width="15" height="50" fill="yellow" stroke="black"/>
+              <rect x="92" y="250" width="15" height="50" fill="yellow" stroke="black"/>
+              <rect x="125" y="250" width="15" height="50" fill="yellow" stroke="black"/>
+              <polygon points="50,220 10,250 50,250" fill="#4472C4" stroke="black"/>
+              <polygon points="150,220 190,250 150,250" fill="#4472C4" stroke="black"/>
+              <rect x="50" y="80" width="100" height="170" fill="red" stroke="black"/>
+              <polygon points="100,10 50,80 150,80" fill="#00B050" stroke="black"/>
+              <circle cx="100" cy="115" r="20" fill="yellow" stroke="black"/>
+              <circle cx="100" cy="170" r="20" fill="yellow" stroke="black"/>
+              <rect x="65" y="210" width="20" height="25" fill="#9BC2E6" stroke="black"/>
+              <rect x="115" y="210" width="20" height="25" fill="#9BC2E6" stroke="black"/>
+            </svg>
+        </div>
+        <a class="back-link" href="index.html">◀ Regresar al índice principal</a>
+    </main>
+</body>
+</html>

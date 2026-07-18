@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gráfico 4</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        nav {
+            background-color: #b449b1;
+            padding: 15px 0;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        nav ul li a:hover, nav ul li a.activo {
+            background-color: rgb(233, 109, 233);
+        }
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        p {
+            text-align: center; /* Texto centrado */
+        }
+        .svg-box {
+            display: flex;
+            flex-direction: row; /* Cambio a horizontal */
+            justify-content: center; /* Centrado de los gráficos */
+            flex-wrap: wrap; /* Permite que se adapten a pantallas más pequeñas */
+            gap: 20px;
+            align-items: center;
+        }
+        .svg-box svg {
+            background-color: #ecf0f1;
+            border: 1px dashed #7f8c8d;
+            max-width: 100%;
+        }
+        .back-link {
+            display: block; /* Cambiado a bloque para centrar correctamente */
+            text-align: center;
+            margin-top: 30px;
+            color: #b449b1;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="grafico1.html">GRÁFICO 1</a></li>
+            <li><a href="grafico2.html">GRÁFICO 2</a></li>
+            <li><a href="grafico3.html">GRÁFICO 3</a></li>
+            <li><a href="grafico4.html" class="activo">GRÁFICO 4</a></li>
+            <li><a href="grafico5.html">GRÁFICO 5</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Gráfico 4</h1>
+        <p>Este gráfico presenta composiciones más complejas como un castillo y un personaje.</p>
+        <div class="svg-box">
+            <svg width="300" height="300">
+              <rect x="20" y="150" width="60" height="150" fill="#FFD966" stroke="none"/>
+              <rect x="220" y="150" width="60" height="150" fill="#FFD966" stroke="none"/>
+              <rect x="100" y="100" width="100" height="200" fill="#ED7D31" stroke="none"/>
+              <rect x="125" y="220" width="50" height="80" fill="darkred" stroke="none"/>
+              <polygon points="50,60 20,150 80,150" fill="#00B050" stroke="none"/>
+              <polygon points="250,90 220,150 280,150" fill="#00B050" stroke="none"/>
+              <polygon points="150,20 100,100 200,100" fill="#D000FF" stroke="none"/>
+              <polygon points="50,190 70,210 50,230 30,210" fill="#5B9BD5" stroke="none"/>
+              <polygon points="250,230 270,250 250,270 230,250" fill="#D000FF" stroke="none"/>
+              <polygon points="150,130 175,160 150,190 125,160" fill="#5B9BD5" stroke="none"/>
+              <circle cx="250" cy="190" r="15" fill="#5B9BD5" stroke="none"/>
+              <polygon points="50,60 50,10 90,35" fill="red" stroke="none"/>
+              <polygon points="250,90 250,40 290,65" fill="red" stroke="none"/>
+            </svg>
+            <svg width="300" height="300">
+              <rect x="40" y="240" width="80" height="40" fill="#92D050" stroke="black"/>
+              <rect x="180" y="240" width="80" height="40" fill="#92D050" stroke="black"/>
+              <rect x="120" y="240" width="60" height="40" fill="yellow" stroke="black"/>
+              <rect x="100" y="140" width="100" height="100" fill="#92D050" stroke="black"/>
+              <polygon points="40,240 100,140 100,200" fill="#5B9BD5" stroke="black"/>
+              <polygon points="260,240 200,140 200,200" fill="#5B9BD5" stroke="black"/>
+              <circle cx="40" cy="140" r="20" fill="red" stroke="black"/>
+              <circle cx="260" cy="140" r="20" fill="red" stroke="black"/>
+              <circle cx="150" cy="100" r="50" fill="red" stroke="black"/>
+              <circle cx="130" cy="90" r="5" fill="black"/>
+              <circle cx="170" cy="90" r="5" fill="black"/>
+              <circle cx="150" cy="110" r="12" fill="#ED7D31" stroke="black"/>
+              <path d="M130,125 Q150,140 170,125" fill="transparent" stroke="black" stroke-width="2"/>
+              <polygon points="150,20 90,60 210,60" fill="#5B9BD5" stroke="black"/>
+              <polygon points="150,155 120,145 120,165" fill="#5B9BD5" stroke="black"/>
+              <polygon points="150,155 180,145 180,165" fill="#5B9BD5" stroke="black"/>
+              <circle cx="150" cy="180" r="8" fill="red"/>
+              <circle cx="150" cy="210" r="8" fill="red"/>
+            </svg>
+        </div>
+        <a class="back-link" href="index.html">◀ Regresar al índice principal</a>
+    </main>
+</body>
+</html>

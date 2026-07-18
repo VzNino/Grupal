@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gráfico 3</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        nav {
+            background-color: #b449b1;
+            padding: 15px 0;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        nav ul li a:hover, nav ul li a.activo {
+            background-color: rgb(233, 109, 233);
+        }
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        p {
+            text-align: center; /* Texto descriptivo centrado */
+        }
+        .svg-box {
+            display: flex;
+            flex-direction: row; /* Alineación horizontal */
+            justify-content: center; /* Centrado horizontal */
+            flex-wrap: wrap; /* Adaptabilidad para pantallas móviles */
+            gap: 20px;
+            align-items: center;
+        }
+        .svg-box svg {
+            background-color: #ecf0f1;
+            border: 1px dashed #7f8c8d;
+            max-width: 100%;
+        }
+        .back-link {
+            display: block; /* Convertido a bloque para centrar con text-align */
+            text-align: center;
+            margin-top: 30px;
+            color: #b449b1;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="grafico1.html">GRÁFICO 1</a></li>
+            <li><a href="grafico2.html">GRÁFICO 2</a></li>
+            <li><a href="grafico3.html" class="activo">GRÁFICO 3</a></li>
+            <li><a href="grafico4.html">GRÁFICO 4</a></li>
+            <li><a href="grafico5.html">GRÁFICO 5</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Gráfico 3</h1>
+        <p>Este gráfico presenta figuras superpuestas: círculos, rectángulos y rombos combinados.</p>
+        <div class="svg-box">
+            <svg width="200" height="200">
+              <circle cx="70" cy="70" r="50" fill="yellow" stroke="red" stroke-width="4"/>
+              <circle cx="140" cy="80" r="50" fill="#0070C0" stroke="yellow" stroke-width="4"/>
+              <circle cx="100" cy="130" r="55" fill="red" stroke="#0070C0" stroke-width="4"/>
+            </svg>
+            <svg width="200" height="150">
+              <rect x="5" y="5" width="190" height="140" fill="white" stroke="#7030A0" stroke-width="4"/>
+              <ellipse cx="100" cy="75" rx="90" ry="65" fill="white" stroke="black" stroke-width="3"/>
+              <polygon points="100,20 40,130 160,130" fill="black" stroke="red" stroke-width="4"/>
+            </svg>
+            <svg width="250" height="200">
+              <rect x="5" y="5" width="240" height="190" fill="#2E528E" stroke="darkred" stroke-width="4"/>
+              <polygon points="125,15 230,80 190,185 60,185 20,80" fill="#2E528E" stroke="#F4B084" stroke-width="6"/>
+              <circle cx="125" cy="110" r="65" fill="red" stroke="white" stroke-width="4"/>
+            </svg>
+            <svg width="200" height="200">
+              <polygon points="100,10 190,100 100,190 10,100" fill="#00B050" stroke="#0070C0" stroke-width="4"/>
+              <circle cx="100" cy="100" r="60" fill="red" stroke="#0070C0" stroke-width="3"/>
+            </svg>
+        </div>
+        <a class="back-link" href="index.html">◀ Regresar al índice principal</a>
+    </main>
+</body>
+</html>
